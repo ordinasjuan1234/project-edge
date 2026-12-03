@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-03T20:06:00+00:00",
+  "timestamp": "2026-12-03T20:11:13+00:00",
   "symbol": "ETHUSDT",
-  "price": 1571.84,
+  "price": 1611.57,
   "timeframes": {
     "4H": "BEARISH",
     "1H": "BEARISH",
-    "30M": "BEARISH",
+    "30M": "TRANSITION",
     "15M": "TRANSITION",
     "5M": "BEARISH"
   },
@@ -16,47 +16,47 @@
       "upper": 1646.73,
       "mid": 1616.435,
       "state": "PARTIAL",
-      "distance_pct": 0.00894356521296637,
+      "distance_pct": 0.0,
       "created_index": 496
     },
     "1H": {
-      "type": "BULLISH",
-      "lower": 1556.9,
-      "upper": 1564.21,
-      "mid": 1560.555,
+      "type": "BEARISH",
+      "lower": 1609.43,
+      "upper": 1645.78,
+      "mid": 1627.605,
       "state": "PARTIAL",
-      "distance_pct": 0.005025093663929283,
-      "created_index": 494
+      "distance_pct": 0.00115079809402962,
+      "created_index": 485
     },
     "30M": {
       "type": "BEARISH",
-      "lower": 1589.21,
-      "upper": 1597.89,
-      "mid": 1593.5500000000002,
-      "state": "ACTIVE",
-      "distance_pct": 0.010401500460946771,
-      "created_index": 496
+      "lower": 1610.51,
+      "upper": 1612.29,
+      "mid": 1611.4,
+      "state": "PARTIAL",
+      "distance_pct": 0.0,
+      "created_index": 494
     },
     "15M": {
       "type": "BEARISH",
-      "lower": 1594.02,
-      "upper": 1597.89,
-      "mid": 1595.955,
+      "lower": 1625.29,
+      "upper": 1639.86,
+      "mid": 1632.5749999999998,
       "state": "ACTIVE",
-      "distance_pct": 0.014033435965291703,
-      "created_index": 492
+      "distance_pct": 0.009170950997193441,
+      "created_index": 441
     },
     "5M": {
-      "type": "BULLISH",
-      "lower": 1550.81,
-      "upper": 1557.91,
-      "mid": 1554.3600000000001,
-      "state": "PARTIAL",
-      "distance_pct": 0.008862225162866345,
-      "created_index": 427
+      "type": "BEARISH",
+      "lower": 1627.22,
+      "upper": 1636.16,
+      "mid": 1631.69,
+      "state": "ACTIVE",
+      "distance_pct": 0.009711027135029873,
+      "created_index": 322
     }
   },
-  "alignment": "PULLBACK_OR_WAIT",
+  "alignment": "PARTIAL_ALIGNMENT",
   "decision": {
     "action": "WATCH_SHORT",
     "direction": "SHORT",
@@ -80,87 +80,7 @@
   "manual_scanner": {
     "BTCUSDT": {
       "symbol": "BTCUSDT",
-      "price": 51331.78,
-      "timeframes": {
-        "4H": "BEARISH",
-        "1H": "BEARISH",
-        "30M": "BEARISH",
-        "15M": "BULLISH",
-        "5M": "BEARISH"
-      },
-      "fvg": {
-        "4H": {
-          "type": "BEARISH",
-          "lower": 54790.65,
-          "upper": 55866.0,
-          "mid": 55328.325,
-          "state": "PARTIAL",
-          "distance_pct": 0.0695919532656916,
-          "created_index": 497
-        },
-        "1H": {
-          "type": "BEARISH",
-          "lower": 52089.36,
-          "upper": 52800.0,
-          "mid": 52444.68,
-          "state": "ACTIVE",
-          "distance_pct": 0.016648333332032174,
-          "created_index": 498
-        },
-        "30M": {
-          "type": "BEARISH",
-          "lower": 52299.52,
-          "upper": 52800.0,
-          "mid": 52549.759999999995,
-          "state": "ACTIVE",
-          "distance_pct": 0.020750107931164434,
-          "created_index": 496
-        },
-        "15M": {
-          "type": "BEARISH",
-          "lower": 52348.47,
-          "upper": 52800.0,
-          "mid": 52574.235,
-          "state": "ACTIVE",
-          "distance_pct": 0.020266177392345652,
-          "created_index": 492
-        },
-        "5M": {
-          "type": "BEARISH",
-          "lower": 51539.74,
-          "upper": 51543.47,
-          "mid": 51541.604999999996,
-          "state": "ACTIVE",
-          "distance_pct": 0.004051291422194967,
-          "created_index": 497
-        }
-      },
-      "alignment": "PULLBACK_OR_WAIT",
-      "decision": {
-        "action": "WATCH_SHORT",
-        "direction": "SHORT",
-        "can_execute": false,
-        "reason": "Faltan condiciones: lower_timeframes_no_conflict, pullback_15m, trigger_5m.",
-        "fvg_required": false,
-        "fvg_confirmed": null,
-        "fvg_expected_type": null,
-        "fvg_timeframes": []
-      },
-      "readiness": {
-        "status": "NOT_READY",
-        "bias": "SHORT",
-        "message": "Faltan condiciones: lower_timeframes_no_conflict, pullback_15m, trigger_5m.",
-        "missing_conditions": [
-          "lower_timeframes_no_conflict",
-          "pullback_15m",
-          "trigger_5m"
-        ]
-      },
-      "scanner_signal": "WAIT"
-    },
-    "ETHUSDT": {
-      "symbol": "ETHUSDT",
-      "price": 1571.84,
+      "price": 52884.86,
       "timeframes": {
         "4H": "BEARISH",
         "1H": "BEARISH",
@@ -171,51 +91,130 @@
       "fvg": {
         "4H": {
           "type": "BEARISH",
+          "lower": 54790.65,
+          "upper": 55866.0,
+          "mid": 55328.325,
+          "state": "PARTIAL",
+          "distance_pct": 0.03570170178949896,
+          "created_index": 497
+        },
+        "1H": {
+          "type": "BEARISH",
+          "lower": 52862.22,
+          "upper": 53998.94,
+          "mid": 53430.58,
+          "state": "PARTIAL",
+          "distance_pct": 0.001820674807618136,
+          "created_index": 497
+        },
+        "30M": {
+          "type": "BEARISH",
+          "lower": 52862.22,
+          "upper": 53442.05,
+          "mid": 53152.135,
+          "state": "PARTIAL",
+          "distance_pct": 0.001820674807618136,
+          "created_index": 495
+        },
+        "15M": {
+          "type": "BEARISH",
+          "lower": 52862.22,
+          "upper": 53116.0,
+          "mid": 52989.11,
+          "state": "PARTIAL",
+          "distance_pct": 0.0024112990484888705,
+          "created_index": 491
+        },
+        "5M": {
+          "type": "BEARISH",
+          "lower": 52862.22,
+          "upper": 53068.7,
+          "mid": 52965.46,
+          "state": "PARTIAL",
+          "distance_pct": 0.0,
+          "created_index": 473
+        }
+      },
+      "alignment": "PULLBACK_OR_WAIT",
+      "decision": {
+        "action": "WATCH_SHORT",
+        "direction": "SHORT",
+        "can_execute": false,
+        "reason": "Faltan condiciones: pullback_15m, trigger_5m.",
+        "fvg_required": false,
+        "fvg_confirmed": null,
+        "fvg_expected_type": null,
+        "fvg_timeframes": []
+      },
+      "readiness": {
+        "status": "NOT_READY",
+        "bias": "SHORT",
+        "message": "Faltan condiciones: pullback_15m, trigger_5m.",
+        "missing_conditions": [
+          "pullback_15m",
+          "trigger_5m"
+        ]
+      },
+      "scanner_signal": "WAIT"
+    },
+    "ETHUSDT": {
+      "symbol": "ETHUSDT",
+      "price": 1611.57,
+      "timeframes": {
+        "4H": "BEARISH",
+        "1H": "BEARISH",
+        "30M": "TRANSITION",
+        "15M": "TRANSITION",
+        "5M": "BEARISH"
+      },
+      "fvg": {
+        "4H": {
+          "type": "BEARISH",
           "lower": 1586.14,
           "upper": 1646.73,
           "mid": 1616.435,
           "state": "PARTIAL",
-          "distance_pct": 0.00894356521296637,
+          "distance_pct": 0.0,
           "created_index": 496
         },
         "1H": {
-          "type": "BULLISH",
-          "lower": 1556.9,
-          "upper": 1564.21,
-          "mid": 1560.555,
+          "type": "BEARISH",
+          "lower": 1609.43,
+          "upper": 1645.78,
+          "mid": 1627.605,
           "state": "PARTIAL",
-          "distance_pct": 0.005025093663929283,
-          "created_index": 494
+          "distance_pct": 0.00115079809402962,
+          "created_index": 485
         },
         "30M": {
           "type": "BEARISH",
-          "lower": 1589.21,
-          "upper": 1597.89,
-          "mid": 1593.5500000000002,
-          "state": "ACTIVE",
-          "distance_pct": 0.010401500460946771,
-          "created_index": 496
+          "lower": 1610.51,
+          "upper": 1612.29,
+          "mid": 1611.4,
+          "state": "PARTIAL",
+          "distance_pct": 0.0,
+          "created_index": 494
         },
         "15M": {
           "type": "BEARISH",
-          "lower": 1594.02,
-          "upper": 1597.89,
-          "mid": 1595.955,
+          "lower": 1625.29,
+          "upper": 1639.86,
+          "mid": 1632.5749999999998,
           "state": "ACTIVE",
-          "distance_pct": 0.014033435965291703,
-          "created_index": 492
+          "distance_pct": 0.009170950997193441,
+          "created_index": 441
         },
         "5M": {
-          "type": "BULLISH",
-          "lower": 1550.81,
-          "upper": 1557.91,
-          "mid": 1554.3600000000001,
-          "state": "PARTIAL",
-          "distance_pct": 0.008862225162866345,
-          "created_index": 427
+          "type": "BEARISH",
+          "lower": 1627.22,
+          "upper": 1636.16,
+          "mid": 1631.69,
+          "state": "ACTIVE",
+          "distance_pct": 0.009711027135029873,
+          "created_index": 322
         }
       },
-      "alignment": "PULLBACK_OR_WAIT",
+      "alignment": "PARTIAL_ALIGNMENT",
       "decision": {
         "action": "WATCH_SHORT",
         "direction": "SHORT",
