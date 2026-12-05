@@ -2,56 +2,7 @@
   "version": 5,
   "initial_balance": 10000.0,
   "balance": 9943.238553976656,
-  "position": {
-    "trade_id": "cdfbfc3a0f8c45c2819c169fedbfe835",
-    "symbol": "ETHUSDT",
-    "direction": "SHORT",
-    "signal_entry_price": 1403.68,
-    "entry_price": 1403.3992640000001,
-    "quantity": 0.16082245959512512,
-    "initial_quantity": 0.16082245959512512,
-    "stop_loss": 1431.5163850759368,
-    "take_profit": 1348.0072298481264,
-    "target_plan": [
-      {
-        "name": "TP1",
-        "price": 1375.7032469240633,
-        "fraction_to_final": 0.5,
-        "hit_at": "2026-12-05T11:51:01.032459+00:00"
-      },
-      {
-        "name": "TP2",
-        "price": 1361.8552383860947,
-        "fraction_to_final": 0.75,
-        "hit_at": "2026-12-05T12:15:56.137348+00:00"
-      },
-      {
-        "name": "TP3",
-        "price": 1348.0072298481264,
-        "fraction_to_final": 1.0,
-        "hit_at": null
-      }
-    ],
-    "source": "AUTO",
-    "fee_rate": 0.001,
-    "slippage_rate": 0.0002,
-    "realized_pnl": 0.0,
-    "realized_gross_pnl": 0.0,
-    "realized_fees": 0.0,
-    "partial_closes": [],
-    "opened_at": "2026-12-05T06:21:08.200590+00:00",
-    "trailing_enabled": false,
-    "trailing_pct": null,
-    "trailing_anchor": null,
-    "order_type": "MARKET",
-    "strategy": "PROJECT_EDGE_V3",
-    "risk_pct": 0.005,
-    "risk_budget": 5.01849976235196,
-    "estimated_risk": 5.01849976235196,
-    "estimated_cost": 0.5417838482027646,
-    "estimated_net_reward_risk": 1.6761280020771467,
-    "leverage": 1
-  },
+  "position": null,
   "closed_trades": [
     {
       "symbol": "BTCUSDT",
@@ -1204,6 +1155,62 @@
       "estimated_risk": 4.98036706319587,
       "estimated_cost": 0.7814244789843406,
       "estimated_net_reward_risk": 1.5292970563802748
+    },
+    {
+      "trade_id": "cdfbfc3a0f8c45c2819c169fedbfe835",
+      "symbol": "ETHUSDT",
+      "direction": "SHORT",
+      "entry_price": 1403.3992640000001,
+      "signal_entry_price": 1403.68,
+      "raw_exit_price": 1348.0072298481264,
+      "exit_price": 1348.276831294096,
+      "quantity": 0.16082245959512512,
+      "final_leg_quantity": 0.16082245959512512,
+      "stop_loss": 1431.5163850759368,
+      "take_profit": 1348.0072298481264,
+      "target_plan": [
+        {
+          "name": "TP1",
+          "price": 1375.7032469240633,
+          "fraction_to_final": 0.5,
+          "hit_at": "2026-12-05T11:51:01.032459+00:00"
+        },
+        {
+          "name": "TP2",
+          "price": 1361.8552383860947,
+          "fraction_to_final": 0.75,
+          "hit_at": "2026-12-05T12:15:56.137348+00:00"
+        },
+        {
+          "name": "TP3",
+          "price": 1348.0072298481264,
+          "fraction_to_final": 1.0,
+          "hit_at": "2026-12-05T12:25:48.495524+00:00"
+        }
+      ],
+      "source": "AUTO",
+      "partial_closes": [],
+      "partial_count": 0,
+      "realized_pnl_before_final": 0.0,
+      "final_leg_pnl": 8.422393888975975,
+      "gross_pnl": 8.864925206630282,
+      "fee_rate": 0.001,
+      "slippage_rate": 0.0002,
+      "fees": 0.4425313176543064,
+      "pnl": 8.422393888975975,
+      "reason": "TAKE_PROFIT",
+      "balance": 1012.1223463593678,
+      "is_final": true,
+      "closed_at": "2026-12-05T12:25:49.148989+00:00",
+      "opened_at": "2026-12-05T06:21:08.200590+00:00",
+      "leverage": 1,
+      "order_type": "MARKET",
+      "strategy": "PROJECT_EDGE_V3",
+      "risk_pct": 0.005,
+      "risk_budget": 5.01849976235196,
+      "estimated_risk": 5.01849976235196,
+      "estimated_cost": 0.5417838482027646,
+      "estimated_net_reward_risk": 1.6761280020771467
     }
   ],
   "pending_order": null,
@@ -1212,5 +1219,5 @@
   "auto_updated_at": "2026-08-23T23:53:36.472718+00:00",
   "auto_demo_initial_balance": 1000.0,
   "auto_demo_started_at": "2026-08-29T14:31:02.355472+00:00",
-  "auto_demo_balance": 1003.6999524703918
+  "auto_demo_balance": 1012.1223463593678
 }
